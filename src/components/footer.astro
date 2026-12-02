@@ -1,0 +1,41 @@
+---
+const year = new Date().getFullYear();
+---
+
+<footer class="footer">
+  <div class="footer-container">
+    <p class="footer-brand">Tienda Austro — Artesanías del Austro Ecuatoriano</p>
+    <p class="footer-copy">© {year} Tienda Austro. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    background-color: #1c1917;
+    color: #a8a29e;
+    padding: 1.5rem;
+    margin-top: 3rem;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 0.85rem;
+  }
+
+  .footer-container {
+    max-width: 1150px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .footer-brand {
+    color: #e7e5e4;
+    font-weight: 600;
+    margin: 0;
+  }
+
+  .footer-copy {
+    margin: 0;
+  }
+</style>

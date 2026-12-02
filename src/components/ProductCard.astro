@@ -1,0 +1,118 @@
+---
+interface Props {
+  image: string;
+  alt: string;
+  category: string;
+  title: string;
+  description: string;
+  price: string;
+}
+
+const { image, alt, category, title, description, price } = Astro.props;
+---
+
+<article class="product-card">
+  <div class="image-box">
+    <img src={image} alt={alt} />
+  </div>
+
+  <div class="card-body">
+    <span class="badge">{category}</span>
+    <h3 class="title">{title}</h3>
+    <p class="description">{description}</p>
+
+    <div class="card-footer">
+      <span class="price">{price}</span>
+      <button type="button" class="btn-add">Agregar</button>
+    </div>
+  </div>
+</article>
+
+<style>
+  .product-card {
+    background-color: #ffffff;
+    border: 1px solid #ece6e0;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+
+  .image-box {
+    background-color: #f4efe8;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+  }
+
+  .image-box img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+  }
+
+  .card-body {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  .badge {
+    align-self: flex-start;
+    background-color: #f6ede4;
+    color: #b4532a;
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 0.2rem 0.55rem;
+    border-radius: 9999px;
+    margin-bottom: 0.55rem;
+  }
+
+  .title {
+    margin: 0 0 0.35rem 0;
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: #1c1917;
+  }
+
+  .description {
+    margin: 0 0 1rem 0;
+    font-size: 0.82rem;
+    line-height: 1.4;
+    color: #78716c;
+    flex: 1;
+  }
+
+  .card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: auto;
+  }
+
+  .price {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: #1c1917;
+  }
+
+  .btn-add {
+    background-color: #c85a32;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.42rem 0.85rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+
+  .btn-add:hover {
+    background-color: #a94724;
+  }
+</style>
