@@ -8,7 +8,7 @@ Sitio web desarrollado con **Astro** para el catálogo y presentación de **Tien
 
 ## Captura del catálogo
 
-![Captura del catálogo de Tienda Austro](docs/captura-catalogo.png)
+![Captura del catálogo de Tienda Austro](docs/image.png)
 
 ## Estructura del proyecto
 
