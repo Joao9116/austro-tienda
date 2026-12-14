@@ -1,46 +1,37 @@
-# Astro Starter Kit: Basics
+# Tienda Austro
 
-```sh
-npm create astro@latest -- --template basics
-```
+Sitio web desarrollado con **Astro** para el catálogo y presentación de **Tienda Austro**.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+- **Autor:** Joao León
+- **Sitio en vivo (Vercel):** https://austro-tienda-eight.vercel.app
+- **Documentación de análisis:** `docs/analisis-semana8.pdf`
 
-## 🚀 Project Structure
+## Captura del catálogo
 
-Inside of your Astro project, you'll see the following folders and files:
+![Captura del catálogo de Tienda Austro](docs/captura-catalogo.png)
+
+## Estructura del proyecto
 
 ```text
 /
+├── docs/
+│   ├── analisis-semana8.pdf
+│   └── captura-catalogo.png
 ├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
+│   └── img/
+├── src/
+│   ├── components/
+│   ├── data/
+│   ├── layouts/
+│   └── pages/
 └── package.json
 ```
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+## Comandos
 
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+| Comando | Acción |
+| :--- | :--- |
+| `npm install` | Instala dependencias |
+| `npm run dev` | Inicia el servidor local en `localhost:4321` |
+| `npm run build` | Compila el sitio para producción en `./dist/` |
+| `npm run preview` | Previsualiza la compilación localmente |
