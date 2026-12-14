@@ -1,0 +1,131 @@
+---
+import Navbar from "../components/Navbar.astro";
+import Footer from "../components/footer.astro";
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto — Tienda Austro</title>
+  </head>
+  <body style="margin: 0; background-color: #faf6f0;">
+    <Navbar />
+
+    <main class="contacto-main">
+      <div class="contacto-grid">
+        <aside class="contacto-aside" aria-label="Información de contacto">
+          <h2>Información del taller</h2>
+          <p><strong>Horario:</strong> Lunes a viernes, 09:00 – 18:00</p>
+          <p><strong>Ubicación:</strong> Cuenca y Sígsig, Azuay</p>
+          <p><strong>Redes sociales:</strong> @tiendaaustro</p>
+        </aside>
+
+        <div class="contacto-secciones">
+          <section class="contacto-card" aria-labelledby="sec-escribenos">
+            <h2 id="sec-escribenos">Escríbenos</h2>
+            <p>Envíanos un mensaje para consultas sobre pedidos o piezas artesanales.</p>
+            <form class="contacto-form">
+              <label for="nombre">Nombre</label>
+              <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required />
+
+              <label for="correo">Correo electrónico</label>
+              <input id="correo" name="correo" type="email" placeholder="tu@correo.com" required />
+
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje" required></textarea>
+
+              <button type="submit">Enviar mensaje</button>
+            </form>
+          </section>
+
+          <section class="contacto-card" aria-labelledby="sec-faq">
+            <h2 id="sec-faq">Preguntas frecuentes</h2>
+            <p><strong>¿Cómo funcionan los envíos?</strong> Coordinamos entregas en Cuenca y envíos nacionales.</p>
+            <p><strong>¿Son piezas artesanales?</strong> Sí, trabajamos directamente con talleres del Austro.</p>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <Footer />
+  </body>
+</html>
+
+<style>
+  .contacto-main {
+    max-width: 1120px;
+    margin: 2rem auto;
+    padding: 0 1.25rem;
+    overflow-x: clip;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+
+  .contacto-grid {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    grid-template-areas: "aside contenido";
+    gap: 1.5rem;
+    align-items: start;
+  }
+
+  .contacto-aside {
+    grid-area: aside;
+    background: #ffffff;
+    border: 1px solid #e2d8ce;
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+
+  .contacto-secciones {
+    grid-area: contenido;
+    display: grid;
+    gap: 1.5rem;
+    min-width: 0;
+  }
+
+  .contacto-card {
+    background: #ffffff;
+    border: 1px solid #e2d8ce;
+    border-radius: 10px;
+    padding: 1.25rem;
+    min-width: 0;
+  }
+
+  .contacto-form {
+    display: grid;
+    gap: 0.6rem;
+    margin-top: 0.75rem;
+  }
+
+  .contacto-form input,
+  .contacto-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.65rem 0.8rem;
+    border: 1px solid #cfc4b6;
+    border-radius: 6px;
+    font-family: inherit;
+  }
+
+  .contacto-form button {
+    width: fit-content;
+    padding: 0.65rem 1.25rem;
+    border: none;
+    border-radius: 6px;
+    background: #a84323;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  @media (max-width: 768px) {
+    .contacto-grid {
+      grid-template-columns: 1fr;
+      grid-template-areas:
+        "aside"
+        "contenido";
+    }
+  }
+</style>

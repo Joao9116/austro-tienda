@@ -1,0 +1,81 @@
+---
+const talleres = [
+  {
+    nombre: "Taller Paja Fina del Sur",
+    ciudad: "Sígsig",
+    especialidad: "Sombreros de paja toquilla tejidos a mano"
+  },
+  {
+    nombre: "Cerámica Cañari Austro",
+    ciudad: "Cuenca",
+    especialidad: "Alfarería y piezas esmaltadas con motivos locales"
+  },
+  {
+    nombre: "Hilos de Plata de Chordelec",
+    ciudad: "Chordeleg",
+    especialidad: "Joyería artesanal en filigrana de plata"
+  }
+];
+---
+
+<section class="artesanos-section" aria-labelledby="titulo-artesanos">
+  <div class="artesanos-cabecera">
+    <h2 id="titulo-artesanos">Nuestros artesanos</h2>
+    <p>Talleres locales que elaboran cada pieza con técnicas tradicionales del Austro.</p>
+  </div>
+
+  <div class="artesanos-grid">
+    {talleres.map((taller) => (
+      <article class="taller-card">
+        <span class="taller-ciudad">{taller.ciudad}</span>
+        <h3>{taller.nombre}</h3>
+        <p>{taller.especialidad}</p>
+      </article>
+    ))}
+  </div>
+</section>
+
+<style>
+  .artesanos-section {
+    max-width: 1100px;
+    margin: 2.5rem auto;
+    padding: 0 1rem;
+  }
+
+  .artesanos-cabecera {
+    margin-bottom: 1.25rem;
+  }
+
+  .artesanos-cabecera h2 {
+    margin: 0 0 0.35rem 0;
+  }
+
+  .artesanos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+  }
+
+  .taller-card {
+    border: 1px solid #e2d8ce;
+    border-radius: 10px;
+    padding: 1.1rem;
+    background: #fffdfb;
+  }
+
+  .taller-ciudad {
+    display: inline-block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+  }
+
+  .taller-card h3 {
+    margin: 0 0 0.4rem 0;
+  }
+
+  .taller-card p {
+    margin: 0;
+  }
+</style>
+

@@ -44,6 +44,14 @@ const currentPath = Astro.url.pathname;
       >
         Nosotros
       </a>
+      <a
+        href="/contacto"
+        class={currentPath.startsWith("/contacto")
+          ? "nav-item active"
+          : "nav-item"}
+      >
+        Contacto
+      </a>
     </nav>
   </div>
 </header>
