@@ -1,41 +1,37 @@
----
-const year = new Date().getFullYear();
----
-
-<footer class="footer">
-  <div class="footer-container">
-    <p class="footer-brand">Tienda Austro — Artesanías del Austro Ecuatoriano</p>
-    <p class="footer-copy">© {year} Tienda Austro. Todos los derechos reservados.</p>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-top">
+      Precios en dólares · IVA 15 % incluido · Envíos dentro de Cuenca
+    </p>
+    <p class="footer-bottom">
+      © 2026 Tienda Austro · Proyecto académico de Diseño Web · ITSP Sudamericano
+    </p>
   </div>
 </footer>
 
 <style>
-  .footer {
-    background-color: #1c1917;
-    color: #a8a29e;
-    padding: 1.5rem;
-    margin-top: 3rem;
-    font-family: system-ui, -apple-system, sans-serif;
-    font-size: 0.85rem;
+  .site-footer {
+    background-color: #24201e;
+    color: #b8b0a8;
+    padding: 1.4rem 1.5rem;
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   }
 
-  .footer-container {
-    max-width: 1150px;
+  .footer-inner {
+    max-width: 1120px;
     margin: 0 auto;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-    gap: 0.5rem;
   }
 
-  .footer-brand {
-    color: #e7e5e4;
-    font-weight: 600;
-    margin: 0;
+  .footer-top {
+    margin: 0 0 0.35rem 0;
+    font-size: 0.74rem;
+    color: #d6d0ca;
   }
 
-  .footer-copy {
+  .footer-bottom {
     margin: 0;
+    font-size: 0.72rem;
+    color: #9c948c;
   }
 </style>
